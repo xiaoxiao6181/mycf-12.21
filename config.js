@@ -6,7 +6,7 @@
     apiBaseUrl: local ? '/api/v1' : apiOrigin + '/index.php/api/v1',
     assetOrigin: local ? '' : apiOrigin,
     siteKind: 'mobile',
-    pcSiteUrl: 'https://mycf-jwrdc.ondigitalocean.app',
-    mobileSiteUrl: 'https://mycf-jwrdc.ondigitalocean.app',
+    pcSiteUrl: 'https://hkexp.z11.web.core.windows.net',
+    mobileSiteUrl: 'https://hkexh.z11.web.core.windows.net',
   }
 })()
