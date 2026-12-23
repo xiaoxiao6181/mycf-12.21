@@ -1,1 +1,0 @@
-function o(n,a=localStorage.getItem("locale")||"zh-CN"){const r=String(n||""),t=String(a||"");return t.startsWith("zh-TW")||t.startsWith("zh-HK")?r.replace(/出金/g,"提現"):!t||t.toLowerCase().startsWith("zh")?r.replace(/出金/g,"提现"):r}function s(n,a){return(n||[]).map(r=>({...r,q:o(String((r==null?void 0:r.q)||""),a),a:o(String((r==null?void 0:r.a)||""),a)}))}export{o as a,s as l};
